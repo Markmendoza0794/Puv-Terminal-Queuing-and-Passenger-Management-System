@@ -440,3 +440,40 @@ dialog.driver-popup-dialog::backdrop, dialog.dispatcher-trip-dialog::backdrop, d
   main.driver-auth-page .auth-header img { width: 220px; }
 }
 /* EASYRIDE UNIFIED ROLE GLASS END */
+
+/* HOMEPAGE ACCESS BUTTON START */
+.easyride-app #home button[data-easyride-access="true"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 13px 24px;
+  border: 1px solid #ffb822;
+  border-radius: 10px;
+  background: #ffb822;
+  color: #092849;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+.easyride-app #home button[data-easyride-access="true"]:hover {
+  background: #ffca59;
+  border-color: #ffca59;
+}
+.easyride-app #home button[data-easyride-access="true"]:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 4px;
+}
+/* HOMEPAGE ACCESS BUTTON END */
+
+/* DRIVER DASHBOARD BACKGROUND START */
+html body main.driver-auth-page.driver-dashboard-page {
+  background:
+    linear-gradient(
+      rgba(7, 28, 47, 0.60),
+      rgba(7, 28, 47, 0.80)
+    ),
+    url("/images/driver.png")
+    center / cover no-repeat !important;
+}
+/* DRIVER DASHBOARD BACKGROUND END */

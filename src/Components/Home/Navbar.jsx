@@ -51,12 +51,7 @@ const Navbar = ({
             Home
           </a>
 
-          <a
-            href="#terminal-board"
-            onClick={(event) => navigate(event, "terminal-board")}
-          >
-            Terminal Board
-          </a>
+          
 
           <a href="#about" onClick={(event) => navigate(event, "about")}>
             About

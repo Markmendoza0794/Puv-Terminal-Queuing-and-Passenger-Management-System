@@ -993,3 +993,15 @@ main.dispatcher-auth-page .dispatcher-auth-card {
     padding: 22px 20px;
   }
 }
+
+/* DISPATCHER LOGIN VAN BACKGROUND START */
+html body main.dispatcher-auth-page {
+  background:
+    linear-gradient(
+      rgba(7, 28, 47, 0.65),
+      rgba(7, 28, 47, 0.85)
+    ),
+    url("/images/easyride-hero-van.jpg")
+    center / cover no-repeat !important;
+}
+/* DISPATCHER LOGIN VAN BACKGROUND END */

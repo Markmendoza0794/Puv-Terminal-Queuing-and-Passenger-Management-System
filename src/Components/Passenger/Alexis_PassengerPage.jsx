@@ -61,7 +61,7 @@ const Alexis_PassengerPage = ({ onBack }) => {
         setLastUpdated("");
         setError(
           requestError.name === "AbortError"
-            ? "The request timed out. Please refresh vans."
+            ? "The request timed out. Please wait for the next automatic update or reload this page."
             : requestError instanceof TypeError
               ? "Cannot connect to the server. Please try again."
               : requestError.message

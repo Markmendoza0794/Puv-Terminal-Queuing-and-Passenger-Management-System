@@ -11,7 +11,6 @@ import Navbar from "./Components/Home/Navbar";
 import Hero from "./Components/Home/Hero";
 import QuickInfo from "./Components/Home/QuickInfo";
 import About from "./Components/Home/About";
-import PassengerPreview from "./Components/Home/PassengerPreview";
 import Footer from "./Components/Home/Footer";
 import AccessModal from "./Components/Home/AccessModal";
 
@@ -147,7 +146,6 @@ const App = () => {
       <Hero setAccessOpen={setAccessOpen} />
 
       <QuickInfo />
-      <PassengerPreview />
       <VanGallery />
       <About />
       <Footer />
